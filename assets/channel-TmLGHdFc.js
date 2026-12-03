@@ -1,0 +1,1 @@
+import{xi as e}from"./index-CHMyWMIf.js";import{t}from"./platform-rmfvy5mJ.js";var n=null;function r(){return t()?(n??=(async()=>{try{return(await e().getInfo()).channel===`play`?`play`:`github`}catch{return n=null,`github`}})(),n):Promise.resolve(`web`)}export{r as t};

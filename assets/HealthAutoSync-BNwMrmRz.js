@@ -1,0 +1,1 @@
+import{s as e}from"./health-CR2Gjrr_.js";function t(){return e(),null}export{t as default};

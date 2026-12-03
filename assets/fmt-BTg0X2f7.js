@@ -1,0 +1,1 @@
+import"./index-CHMyWMIf.js";import"./format-CEYb9eFK.js";import{r as e}from"./core-DNK0v5D8.js";var t=()=>e()===`en`?[`M`,`T`,`W`,`T`,`F`,`S`,`S`]:[`L`,`M`,`X`,`J`,`V`,`S`,`D`];export{t};

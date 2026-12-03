@@ -1,0 +1,1 @@
+import{t as e}from"./dist-CPrVJynL.js";function t(){return e.isNativePlatform()}export{t};

@@ -1,0 +1,1 @@
+import{d as e}from"./core-DNK0v5D8.js";import{bn as t,tt as n}from"./index-CHMyWMIf.js";import{t as r}from"./PaywallBody-Dw0ZqN-w.js";var i=t();function a({open:t,onClose:a,feature:o}){return(0,i.jsx)(n,{open:t,onClose:a,title:e(`CalMobile Plus`),size:`tall`,children:(0,i.jsx)(r,{feature:o,onUnlocked:a,onDismiss:a,inSheet:!0})})}export{a as t};

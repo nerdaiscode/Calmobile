@@ -1,0 +1,1 @@
+import{r as e}from"./core-DNK0v5D8.js";import{Si as t}from"./index-CHMyWMIf.js";import"./trial-1donijIH.js";var n=`https://nerdaiscode.github.io/Calmobile/`,r=()=>`${n}${e()===`en`?`privacy.html`:`privacidad.html`}`,i=()=>`${n}${e()===`en`?`terms.html`:`terminos.html`}`,a=e=>t(e);export{r as n,i as r,a as t};
